@@ -12,11 +12,11 @@ export function About() {
               <strong>{profile.quote}</strong>
             </p>
             <p>
-              Great that you'd like to know me. I am 25 years old and a Computing and Systems Engineering student at Pedagogical and
-              Technological University of Colombia. I am a person who can make mistakes and thus learn from them to
-              achieve personal success. I like to be updated in computer science and technologies. I'm currently
-              looking for an opportunity to work and improve my skills, as well as participate in an organization and
-              give back to the community or society.
+              Great that you'd like to know me. I am 25 years old and a Computing and Systems Engineering student at
+              Pedagogical and Technological University of Colombia. I am a person who can make mistakes and thus learn
+              from them to achieve personal success. I like to be updated in computer science and technologies. I'm
+              currently looking for an opportunity to work and improve my skills, as well as participate in an
+              organization and give back to the community or society.
             </p>
             <p>
               Aiming to get and share knowledge, I'm <strong>Co-founder and Co-organizer</strong> of{' '}
