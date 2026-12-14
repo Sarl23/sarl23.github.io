@@ -1,0 +1,32 @@
+# sergio-rojas.dev
+
+Personal portfolio of Sergio Rojas, deployed on Netlify at https://sergio-rojas.dev.
+
+## Stack
+
+- [React](https://react.dev) + [Vite](https://vite.dev) + TypeScript
+- [react-icons](https://react-icons.github.io/react-icons/)
+- Netlify Forms for the contact form
+
+## Development
+
+Requires Node 22 (see `.nvmrc`).
+
+```bash
+npm install
+npm run dev      # dev server
+npm run build    # type-check + production build to dist/
+npm run preview  # serve the production build
+npm run lint
+```
+
+## Structure
+
+- `src/data/profile.ts` — all site content (texts, links, services, skills)
+- `src/components/` — one component per section
+- `src/index.css` — styles; theme tokens (colors, fonts, spacing) live in `:root`
+
+## Deploy
+
+Netlify builds with `npm run build` and publishes `dist/` (see `netlify.toml`).
+The contact form is detected through the hidden static form in `index.html`.
