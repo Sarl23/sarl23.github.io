@@ -46,7 +46,7 @@ export function Contact() {
           </label>
           <label className="form__field">
             <span>Message</span>
-            <textarea name="message" rows={5} placeholder="Your message" required />
+            <textarea name="Message" rows={5} placeholder="Your message" required />
           </label>
           <button type="submit" className="button" disabled={status === 'sending'}>
             {status === 'sending' ? 'Sending…' : 'Send'} <FaPaperPlane aria-hidden />
