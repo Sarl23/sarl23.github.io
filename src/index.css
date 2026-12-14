@@ -137,6 +137,8 @@ ul {
     right: 0;
     flex-direction: column;
     gap: 0;
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
     background: var(--color-bg);
     border-bottom: 1px solid var(--color-border);
   }
