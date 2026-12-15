@@ -50,7 +50,11 @@ export function useGithubRepos(user: string, limit: number, excluded: string[]):
         return res.json() as Promise<Repo[]>
       })
       .then((repos) => {
-        sessionStorage.setItem(cacheKey(user), JSON.stringify({ savedAt: Date.now(), repos }))
+        try {
+          sessionStorage.setItem(cacheKey(user), JSON.stringify({ savedAt: Date.now(), repos }))
+        } catch {
+          // Storage can be blocked or full; the cache is optional.
+        }
         setState({ status: 'success', repos })
       })
       .catch((error: unknown) => {
