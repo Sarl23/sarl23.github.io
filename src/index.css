@@ -402,10 +402,6 @@ ul {
   color: var(--color-accent);
 }
 
-.socials--center {
-  justify-content: center;
-}
-
 /* Footer */
 .footer {
   padding-block: calc(var(--space) * 2);
